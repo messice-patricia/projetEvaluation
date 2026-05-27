@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Orssi Mp" />
+    <meta name="description" content="Ce site est une évaluation de tailwindcss suite à une formation sur celui ci">
+    <meta name="keywords" content="tailwindcss, evaluation, formation">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/x-icon" href="./public/assets/logo/d-clic.webp" />
+    <link rel="stylesheet" href="./src/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <title>D-clic Tailwind Evaluation</title>
+  </head>
+
+  <body class="">
+    <!-- Header -->
+    <header
+      class="font-semibold flex items-center justify-between gap-4 px-5 py-3"
+    >
+      <!-- Logo -->
+      <div class="nav-brand flex items-center gap-2">
+        <img
+          src="./public/assets/logo/logo.png"
+          alt="Logo"
+          class="bg-white rounded-xl"
+        />
+        <span>Personal</span>
+      </div>
+      <!-- Navigation -->
+      <nav
+        class="navbar font-semibold items-center justify-between gap-4 hidden md:flex "
+      >
+        <div class="flex items-center gap-4">
+          <a href="#about">About Me</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact Me</a>
+        </div>
+      </nav>
+      <!-- CTA:Call to Action Button -->
+      <div class="cta">
+        <a href="#" download="" class="btn hidden md:flex items-center gap-3">
+          Resume
+          <span class=""
+            ><img src="./public/assets/icons/icon.png" alt="Download"
+          /></span>
+        </a>
+        <button class="md:hidden">
+          <span class=""
+            ><img src="./public/assets/icons/menu-burger.png" alt="Menu"
+          /></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="mt-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 md:gap-4 lg:px-6 md:grid-rows-1"
+        >
+          <div
+            class="flex flex-col gap-4 items-start md:justify-center justify-start md:p-6 md:col-1 not-md:mt-6 px-4"
+          >
+            <div class="flex flex-col gap-2 text-3xl not-md:text-2xl">
+              <h1 class="">
+                Hi, I'am <span class="font-bold ">Cherelle ONDON</span>.
+              </h1>
+              <p class="font-bold text-clip bg-transparent ">Frontend <span class="[-webkit-text-stroke:2px_#000] text-white">Developer</span></p>
+              <p>based in <span class="font-bold">Congo</span></p>
+            </div>
+            <p class="text-secondary">
+              I'm Orssi Mp Lorem Ipsum is simply dummy text of the printing and
+              typesetting industry. Lorem Ipsum has been the industry's standard
+              dummy text ever since the 1500s, when an unknown printer took a
+              galley of type and scrambled it to specimen book.
+            </p>
+            <div class="flex gap-4 mt-4 mb-4">
+              <div class="icon bg-primary">
+                <img
+                  src="./public/assets/icons/facebook.png"
+                  alt="logo facebook"
+                />
+              </div>
+              <div class="icon">
+                <img src="./public/assets/icons/redis.png" alt="logo redis" />
+              </div>
+              <div class="icon">
+                <img src="./public/assets/icons/twiter.png" alt="logo twitter" />
+              </div>
+              <div class="icon">
+                <img
+                  src="./public/assets/icons/discord.png"
+                  class=""
+                  alt="logo discord"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="row-1 md:col-2 flex justify-center items-center md:items-start w-full not-md:mb-6"
+          >
+            <img
+              src="./public/assets/image/Image-hero-section.png"
+              alt="Image hero section"
+              class="lg:size-full min-h-[200px] object-cover"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Section Skills -->
+      <section
+        id="skills"
+        class="flex md:flex-col flex-row items-center justify-center"
+      >
+        <div
+          class="topSkills flex flex-col md:flex-row lg:gap-12 gap-6 p-4 items-center justify-center md:p-16 w-full"
+        >
+          <div
+            class="size-full border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35 sm:w-full h-35"
+          >
+            <img
+              src="./public/assets/icons/icon-git.png"
+              alt="Icon git"
+              class="object-cover size-12 md:size-20"
+            />
+            <p class="text-sm md:text-2xl">Git</p>
+          </div>
+          <div
+            class="bg-primary text-white size-full sm:w-full h-35 md:size-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center"
+          >
+            <img
+              src="./public/assets/icons/icon-javscript.png"
+              alt="Icon javascript"
+              class="object-cover mt-3 md:size-16"
+            />
+            <p class="text-sm md:text-2xl">Javascipt</p>
+          </div>
+          <div
+            class="w-full h-35 size-full border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-sass.png"
+              alt="Icon sass"
+              class="object-cover size-12 md:size-20"
+            />
+            <p class="">Sass</p>
+          </div>
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-nest.png"
+              alt="Icon nestjs"
+              class="object-cover size-8 md:size-12"
+            />
+            <p class="text-sm md:text-2xl">Nestjs</p>
+          </div>
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="/public/assets/icons/icon-storybook.png"
+              alt="Icon storybook"
+              class="object-cover size-8 md:size-12"
+            />
+            <p class="text-sm md:text-2xl">Storybook</p>
+          </div>
+        </div>
+        <div
+          class="bottomSkills flex flex-col md:flex-row lg:gap-12 gap-6 p- items-center justify-center md:p-16 w-full not-md:col-2"
+        >
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-nest.png"
+              alt="Icon nestjs"
+              class="object-cover size-8 md:size-12"
+            />
+            <p class="text-sm md:text-2xl">Nestjs</p>
+          </div>
+
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-git.png"
+              alt="Icon git"
+              class="object-cover size-12 md:size-20"
+            />
+            <p class="text-sm md:text-2xl">Git</p>
+          </div>
+
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-storybook.png"
+              alt="Icon storybook"
+              class="object-cover size-8 md:size-12"
+            />
+            <p class="text-sm md:text-2xl">Storybook</p>
+          </div>
+
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-socket.png"
+              alt="Icon nestjs"
+              class="object-cover size-8 md:size-12"
+            />
+            <p class="text-sm md:text-2xl">Nestjs</p>
+          </div>
+          <div
+            class="w-full h-35 border-2 border-dark grid grid-rows-2 items-center justify-items-center md:size-35"
+          >
+            <img
+              src="./public/assets/icons/icon-sass.png"
+              alt="Icon sass"
+              class="object-cover size-12 md:size-20"
+            />
+            <p class="">Sass</p>
+          </div>
+        </div>
+      </section>
+      <!-- Experience section -->
+      <section id="experience" class="text-white bg-primary">
+        <h2 class="text-2xl md:text-3xl text-center">
+          My <span class="font-bold">Experience</span>
+        </h2>
+        <div class="space-y-4 p-4">
+          <div
+            class="space-y-3 mx-auto w-full md:w-3/4 p-4 border border-dark rounded-xl"
+          >
+            <div
+              class="flex md:flex-row flex-col md:items-center justify-between"
+            >
+              <div class="flex gap-3">
+                <img
+                  src="./public/assets/icons/google.png"
+                  alt="Google icon"
+                  class="object-cover size"
+                />
+                <span>Lead Engineer Sofware at Google</span>
+              </div>
+              <p>2019 - Present</p>
+            </div>
+            <p class="text-secondary">
+              As a Senior Software Engineer at Google, I played a pivotal role
+              in developing innovative solutions for Google's core search
+              algorithms. Collaborating with a dynamic team of engineers, I
+              contributed to the enhancement of search accuracy and efficiency,
+              optimizing user experiences for millions of users worldwide.
+            </p>
+          </div>
+        </div>
+        <div class="space-y-4 p-4">
+          <div
+            class="space-y-3 mx-auto w-full md:w-3/4 p-4 border bg-dark border-dark rounded-xl"
+          >
+            <div
+              class="flex md:flex-row flex-col md:items-center justify-between"
+            >
+              <div class="flex gap-3">
+                <img
+                  src="./public/assets/icons/youtube.png"
+                  alt="Youtube icon"
+                  class="object-cover"
+                />
+                <span> Engineer Sofware at Youtube</span>
+              </div>
+              <p>Jan 2017 - Oct 2019</p>
+            </div>
+            <p class="">
+              At Youtube, I served as a Software Engineer, focusing on the
+              design and implementation of backend systems for the social media
+              giant's dynamic platform. Working on projects that involved
+              large-scale data processing and user engagement features, I
+              leveraged my expertise to ensure seamless functionality and
+              scalability.
+            </p>
+          </div>
+        </div>
+        <div class="p-4">
+          <div
+            class="space-y-3 mx-auto w-full md:w-3/4 p-4 border border-dark rounded-xl"
+          >
+            <div
+              class="flex md:flex-row flex-col md:items-center justify-between"
+            >
+              <div class="flex gap-3">
+                <img
+                  src="./public/assets/icons/apple.png"
+                  alt="Google icon"
+                  class="object-cover"
+                />
+                <span>Junoir Engineer Sofware at Apple</span>
+              </div>
+              <p>Jan 2016- Dec 2017</p>
+            </div>
+            <p class="text-secondary">
+              During my tenure at Apple, I held the role of Software Architect,
+              where I played a key role in shaping the architecture of
+              mission-critical software projects. Responsible for designing
+              scalable and efficient systems, I provided technical leadership to
+              a cross-functional team.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section
+        id="about"
+        class="flex flex-col justify-center items-center px-8 py-6 lg:flex-row"
+      >
+        <div class="container">
+          <img
+            src="public/assets/image/about-section-image.png"
+            class="w-3/4 mx-auto"
+            alt="About section image"
+          />
+        </div>
+        <div class="lg:space-y-5 space-y-3 container mt-6">
+          <h2 class="text-2xl">About <span class="font-bold">Me</span></h2>
+          <p class="text-sm md:text-base text-secondary">
+            I'm a passionate, self-proclaimed designer who specializes in full
+            stack development (React.js & Node.js). I am very enthusiastic about
+            bringing the technical and visual aspects of digital products to
+            life. User experience, pixel perfect design, and writing clear,
+            readable, highly performant code matters to me.
+          </p>
+
+          <p class="text-sm md:text-base text-secondary">
+            I began my journey as a web developer in 2015, and since then, I've
+            continued to grow and evolve as a developer, taking on new
+            challenges and learning the latest technologies along the way. Now,
+            in my early thirties, 7 years after starting my web development
+            journey, I'm building cutting-edge web applications using modern
+            technologies such as Next.js, TypeScript, Nestjs, Tailwindcss,
+            Supabase and much more.
+          </p>
+          <p class="text-sm md:text-base text-secondary">
+            When I'm not in full-on developer mode, you can find me hovering
+            around on twitter or on indie hacker, witnessing the journey of
+            early startups or enjoying some free time. You can follow me on
+            Twitter where I share tech-related bites and build in public, or you
+            can follow me on GitHub.
+          </p>
+        </div>
+      </section>
+      <!-- Projects Section -->
+      <section
+        id="projects"
+        class="text-white bg-primary items-center justify-between md:p-6 p-2"
+      >
+        <h2 class="text-2xl text-center">
+          My <span class="font-bold">Projects</span>
+        </h2>
+        <div class="flex flex-col md:flex-row items-center justify-center p-3">
+          <div class="w-full md:w-[500px] overflow-hidden">
+            <img
+              src="./public/assets/image/image-project-one.png"
+              alt="Image project 1"
+              width="500"
+              class=""
+            />
+          </div>
+          <div class="w-full md:w-[500px] space-y-6 p-4">
+            <span class="font-bold">01</span>
+            <h3 class="font-bold">Crypto Screener Application</h3>
+            <p
+              class="text-secondary text-justify text-base md:w-4/5 md:text-1xl max-w-full"
+            >
+              I'm Evren Shah Lorem Ipsum is simply dummy text of the printing
+              and typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to specimen book.
+            </p>
+            <i class="bi bi-box-arrow-up-right text-base"></i>
+          </div>
+        </div>
+        <div
+          class="flex flex-col md:flex-row-reverse items-center justify-center p-3"
+        >
+          <div class="w-full md:w-[500px] overflow-hidden">
+            <img
+              src="./public/assets/image/image-project-two.png"
+              alt="Image project 2"
+              width="500"
+            />
+          </div>
+          <div class="w-full md:w-[500px] space-y-6">
+            <span class="font-bold">02</span>
+            <h3 class="font-bold">Crypto Screener Application</h3>
+            <p
+              class="text-secondary text-justify text-base md:w-4/5 md:text-1xl max-w-full p-4"
+            >
+              I'm Evren Shah Lorem Ipsum is simply dummy text of the printing
+              and typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to specimen book.
+            </p>
+            <i class="bi bi-box-arrow-up-right text-base"></i>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row items-center justify-center p-3">
+          <div class="w-full md:w-[500px] overflow-hidden">
+            <img
+              src="./public/assets/image/image-project-three.png"
+              alt="Image Project 3"
+              width="500"
+            />
+          </div>
+          <div class="w-full md:w-[500px] space-y-6">
+            <span class="font-bold">03</span>
+            <h3 class="font-bold">Blog Website Template</h3>
+            <p
+              class="text-secondary text-justify text-base md:w-4/5 md:text-1xl max-w-full p-4"
+            >
+              I'm Evren Shah Lorem Ipsum is simply dummy text of the printing
+              and typesetting industry. Lorem Ipsum has been the industry's
+              standard dummy text ever since the 1500s, when an unknown printer
+              took a galley of type and scrambled it to specimen book.
+            </p>
+            <i class="bi bi-box-arrow-up-right text-base"></i>
+          </div>
+        </div>
+      </section>
+      <!-- Tesmonials Section -->
+      <section id="tesmonials" class="py-16 text-center my-4">
+        <h2 class="text-2xl my-8">
+          My <span class="font-bold">Tesmonials</span>
+        </h2>
+        <div class="flex flex-col items-center md:justify-center  md:flex-row gap-6">
+          <div
+            class="flex flex-col md:flex-row flex-wrap items-center justify-center gap-6"
+          >
+            <div
+              class="w-[350px] rounded-2xl shadow h-auto flex flex-col items-center justify-center p-4"
+            >
+              <div class="size-23">
+                <img
+                  src="./public/assets/image/testimoni-image-1.png"
+                  alt="Avatar"
+                  class="size-full object-cover"
+                />
+              </div>
+              <div class="text-center space-y-4">
+                <p class="text-justify">
+                  I recently had to jump on 10+ different calls across eight
+                  different countries to find the right owner.
+                </p>
+                <span class="inline-block h-1 w-18 bg-primary"></span>
+                <p>
+                  Flora sheen
+                  <br />
+                </p>
+                <span class="text-secondary">Designer</span>
+              </div>
+            </div>
+            <div
+              class="bg-primary text-white w-[350px] rounded-2xl shadow h-auto flex flex-col items-center justify-center p-4"
+            >
+              <div class="size-23">
+                <img
+                  src="./public/assets/image/testimoni-image-2.png"
+                  alt="Image temoin 2"
+                  class="size-full object-cover"
+                />
+              </div>
+              <div class="text-center space-y-4">
+                <p class="text-justify">
+                  I recently had to jump on 10+ different calls across eight
+                  different countries to find the right owner.
+                </p>
+                <span class="inline-block h-1 w-18 bg-primary"></span>
+                <p>
+                  Evren Shah
+                  <br />
+                </p>
+                <span class="text-secondary">Designer</span>
+              </div>
+            </div>
+            <div
+              class="w-[350px] rounded-2xl shadow h-auto flex flex-col items-center justify-center p-4"
+            >
+              <div class="size-23">
+                <img
+                  src="./public/assets/image/testimoni-image-1.png"
+                  alt="Avatar"
+                  class="size-full object-cover"
+                />
+              </div>
+              <div class="text-center space-y-4">
+                <p class="text-justify">
+                  I recently had to jump on 10+ different calls across eight
+                  different countries to find the right owner.
+                </p>
+                <span class="inline-block h-1 w-18 bg-primary"></span>
+                <p>
+                  Flora sheen
+                  <br />
+                </p>
+                <span class="text-secondary">Designer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section
+        id="contact"
+        class="flex flex-col md:flex-row justify-around p-4 gap-3"
+      >
+        <form
+          class="flex flex-col md:items-center justify-center space-y-5 w-full max-w-lg"
+        >
+          <input
+            id="name"
+            type="text"
+            name="name"
+            placeholder="Your name"
+            class="w-[350px] p-4 bg-transparent border border-secondary rounded-lg outline-none"
+          />
+
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="email"
+            class="w-[350px] border border-secondary rounded-lg py-3 px-5 outline-none bg-transparent"
+          />
+
+          <input
+            type="text"
+            id="websiteInfo"
+            name="websiteInfo"
+            placeholder="Your website (if exist)"
+            class="w-[350px] border border-secondary rounded-lg py-3 px-5 outline-none bg-transparent"
+          />
+          <textarea
+            name="message"
+            id="messaeg"
+            class="resize-none w-[350px] border border-secondary rounded-lg py-3 px-5 outline-none bg-transparent"
+          ></textarea>
+          <div class="flex flex-col  md:flex-row gap-2 mt-4 mb-4">
+            <button class="btn w-fit">Get In Touch</button>
+            <div class="flex gap-4 items-center justiffy-center">
+              <div class="icon bg-primary">
+                <img
+                  src="./public/assets/icons/facebook.png"
+                  alt="logo facebook"
+                />
+              </div>
+              <div class="icon">
+                <img src="./public/assets/icons/redis.png" alt="logo redis" />
+              </div>
+              <div class="icon">
+                <img src="./public/assets/icons/twiter.png" alt="logo twitter" />
+              </div>
+              <div class="icon">
+                <img
+                  src="./public/assets/icons/discord.png"
+                  class=""
+                  alt="logo discord"
+                />
+              </div>
+            </div>
+          </div>
+        </form>
+        <div
+          class="flex flex-col space-y-5 justify-center sm:items-start  px-4 w-full"
+        >
+          <h2 class="text-4xl font-bold">
+            Let's <span class="font-bold text-clip bg-transparent ">Frontend <span class="[-webkit-text-stroke:2px_#000] text-white">talk</span> for <br />
+            Something special
+          </h2>
+          <p
+            class="text-secondary md:text-justify max-w-md text-base sm:text-lg md:text-2xl"
+          >
+            I seek to push the limits of creativity to create high-engaging,
+            user-friendly, and memorable interactive experiences.
+          </p>
+          <address
+            class="font-bold text-justify max-w-md text-base sm:text-lg md:text-2xl"
+          >
+            <a href="mailto:macherelleondon@gmail.com">macherelleondon@gmail.com</a>
+            <p>069335144</p>
+          </address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottomPage bg-primary text-white flex justify-between p-4">
+      <div class="flex items-center gap-2">
+        <img
+          src="./public/assets/logo/logo.png"
+          alt="Logo"
+          class="bg-white rounded-xl"
+        />
+        <span>Personal</span>
+      </div>
+      <p class="text-right text-xs">
+        @ 2019-2023 Personal <br />
+        Made In Figma
+      </p>
+    </footer>
+  </body>
+</html>
